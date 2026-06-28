@@ -16,7 +16,12 @@ Here are some ideas to get you started:
 -->
 
 👋 Hi, I’m @dev-mohit-1919
+
 👀 I’m interested in web-development
+
 🌱 Currently I'm a Student.
+
 💞️ I’m looking to collaborate on any project with my field of interest.
+
 📫 Connect with me on Linkedin
+

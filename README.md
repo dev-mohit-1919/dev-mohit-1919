@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-👋 Hi, I’m @dev-mohit-1919
+👋 Hi, I’m Mohit
 
 👀 I’m interested in web-development
 

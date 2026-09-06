@@ -25,7 +25,9 @@ Here are some ideas to get you started:
 
 📫 Connect with me on Linkedin
 
+
 ---
+
 
 ### 🛠️ Tech Stack & Tools
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -33,6 +35,17 @@ Here are some ideas to get you started:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
+---
+
+
+### 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=dev-mohit-tanwar&show_icons=true&theme=tokyonight" alt="Mohit's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-mohit-tanwar&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
+</p>
+
 
 ---
 
